@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&lines=Hey+there!+I'm+Varun+Soni+%F0%9F%91%8B;Software+Engineer+%40+Nextwave+Multimedia;Web+Apps+%C2%B7+Game+Backends+%C2%B7+AWS;Code.+Designed.+Engineered.+Shipped.+Scaled." alt="Typing headlines" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=720&lines=Hey+there!+I'm+Varun+Soni+%F0%9F%91%8B;Software+Engineer;Web+Apps+%C2%B7+Game+Backends+%C2%B7+AWS;Code.+Designed.+Engineered.+Shipped.+Scaled." alt="Typing headlines" />
 
   <p>
     <a href="https://varunsoni.vercel.app"><b>varunsoni.vercel.app</b></a> ·
@@ -21,27 +21,12 @@
 
 ### 👨‍💻 About Me
 
-I build **web apps, game backends and the admin tools that keep them running**. I'm currently at
-**Nextwave Multimedia**, working on the game servers and AWS infrastructure behind the
-**World Cricket Championship (WCC)** games.
-
-- 🎮 Managing the game servers for **WCC, WCC2, WCC3 and WCC4** and the **AWS** infrastructure behind them
-- 🔁 Migrating legacy **PHP** services to **Node.js**
-- 🛠️ Building and maintaining the **back-office and admin panels** for these games
-- 🖥️ Handling day-to-day **server and system administration**
-- 🤖 Shipping with **Claude Code**: planning, parallel agents, adversarial review and automated verification
+I build **web apps, game backends and the admin tools that keep them running**, with a front-end background and
+full-stack habits. Lately that means servers, **AWS** and careful migrations from **PHP** to **Node.js**, shipped with
+**Claude Code**.
 
 **How I think:** front-end roots, full-stack habits · migrate carefully, ship confidently · servers are products too ·
 fewer moving parts, more uptime · interfaces that feel effortless.
-
----
-
-### 💼 Experience
-
-| Role | Company | When |
-|---|---|---|
-| **Software Engineer** (joined as Front End Developer; grew into full-stack and infrastructure) | Nextwave Multimedia Pvt. Ltd. | Aug 2025 – Present |
-| **Summer Intern, Software Development**: React web app for the Nazara ONDC g-Commerce initiative | Nazara Technologies Limited | Jun 2024 – Aug 2024 |
 
 ---
 
@@ -94,18 +79,6 @@ fewer moving parts, more uptime · interfaces that feel effortless.
 | **KnowYourWeather** | Current weather for any city, powered by RapidAPI (Next.js) | [Live](https://knowyourweather-nextjs.vercel.app) · [Code](https://github.com/VarunSoni1001/weather-app-nextjs) |
 
 More on [varunsoni.vercel.app/projects](https://varunsoni.vercel.app/projects).
-
----
-
-### 🎓 Education
-
-- **MBA, Business Analytics**, Vivekananda Global University, Jaipur (2026 – present, alongside full-time work)
-- **B.Tech., Computer Science Engineering**, GD Goenka University, Gurugram (2021 – 2025)
-
-### 🏆 Achievements
-
-🏅 **Best Business/Startup Project** at *Ideathon 1.1* and *Ideathon 1.2*, recognised for technical innovation,
-creative execution and entrepreneurial spirit.
 
 ---
 
